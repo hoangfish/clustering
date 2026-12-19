@@ -1,0 +1,4 @@
+setting,NMI ours,NMI paper,ΔNMI ours,ΔNMI paper,ACC ours,ACC paper,ΔACC ours,ΔACC paper,ARI ours,ARI paper,ΔARI ours,ΔARI paper
+both,0.41,0.705,0.0,0.0,0.468,0.79,0.0,0.0,0.273,0.637,0.0,0.0
+ins_only,0.4,0.699,-0.009,-0.006,0.507,0.782,0.039,-0.008,0.305,0.616,0.032,-0.021
+clu_only,0.181,0.592,-0.229,-0.113,0.269,0.657,-0.199,-0.133,0.096,0.499,-0.178,-0.138
