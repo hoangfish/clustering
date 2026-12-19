@@ -1,0 +1,4 @@
+M (true = 10),acc,nmi,ari,silhouette,davies_bouldin,calinski_harabasz,non-empty clusters
+5,0.394,0.42,0.276,0.121,2.577,673.168,5
+10,0.468,0.41,0.273,0.159,1.922,683.122,10
+20,0.35,0.411,0.245,0.173,1.703,541.555,20
