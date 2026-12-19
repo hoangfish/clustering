@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data/*
+!data/.gitkeep
+results/ckpt/
+*.pt
+wandb/
+notebooks/__marimo__/
+colab/data
+colab/results
