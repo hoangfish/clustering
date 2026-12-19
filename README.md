@@ -88,8 +88,8 @@ Bản dự phòng (mở thẳng từ GitHub, chạy lại từ đầu trên Cola
 Để chạy lại trên Colab chỉ cần chọn **Runtime → Run all** (runtime CPU mặc định là đủ). Các notebook đọc lại kết quả đã chạy sẵn trong
 `results/` nên không huấn luyện lại; lần chạy đầu sẽ tải dataset và chạy k-means baseline nên mất vài phút.
 
-**Project W&B (tổng):** https://forge.coreweave.com/wandb/hoangphucpham1973-vnuhcm-university-of-science-hcmus-/contrastive-clustering
-Vì trường không cấp được quyền public để share và nhóm cũng có thử tạo WB cá nhân nhưng vẫn không thể set Project visibility: Public được nên nhóm đưa lại những biểu đồ cần vào W&B.pdf trong project (nhóm có thể sẽ tìm cách để public nếu có thể)
+**Project W&B (tổng):** https://forge.coreweave.com/wandb/hoangphucpham1973-vnuhcm-university-of-science-hcmus-/contrastive-clustering/reports/Contrastive-Clustering-Experiments--VmlldzoxODQ2MDEyMw?accessToken=hefl0l4qvhdgvr9bzcihaw5j6trs3dra03z6aqz5qlr30xm0b4j92q1c9cp37pym
+Vì trường không cấp được quyền public để share và nhóm cũng có thử tạo WB cá nhân nhưng vẫn không thể set Project visibility: Public được nên nhóm đưa lại những biểu đồ cần vào W&B.pdf trong project (nhóm có thể sẽ tìm cách để public nếu có thể) (link tổng ở trên cũng có thể xem report được )
 Mỗi run được đặt tên theo `results/<tên>.json` (ví dụ `main_cifar10`, `abl_ent0`, `new_fmnist`). Nếu trên W&B còn các run cũ
 của những lần chạy thử (ví dụ bản 30 epoch), kết quả chính thức là các run **100 epoch** tương ứng với file trong `results/`.
 
