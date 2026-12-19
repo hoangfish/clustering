@@ -1,0 +1,4 @@
+,acc,nmi,ari,silhouette,davies_bouldin,calinski_harabasz
+k-means (raw pixels),0.54,0.512,0.374,0.143,1.966,1263.803
+CC (cluster head argmax),0.666,0.628,0.528,0.174,2.281,499.247
+CC + k-means on ICH,0.625,0.603,0.469,0.177,2.365,521.707
