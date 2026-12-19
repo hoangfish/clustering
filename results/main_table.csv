@@ -1,0 +1,17 @@
+dataset,method,NMI,ACC,ARI
+cifar10,CC (ours),0.458,0.501,0.31
+cifar10,"K-means (ours, pixels)",0.079,0.206,0.042
+cifar10,K-means (paper),0.087,0.229,0.049
+cifar10,DEC (paper),0.257,0.301,0.161
+cifar10,DAC (paper),0.396,0.522,0.306
+cifar10,DCCM (paper),0.496,0.623,0.408
+cifar10,PICA (paper),0.591,0.696,0.512
+cifar10,CC (paper),0.705,0.79,0.637
+cifar100,CC (ours),0.296,0.292,0.124
+cifar100,"K-means (ours, pixels)",0.084,0.135,0.028
+cifar100,K-means (paper),0.084,0.13,0.028
+cifar100,DEC (paper),0.136,0.185,0.05
+cifar100,DAC (paper),0.185,0.238,0.088
+cifar100,DCCM (paper),0.285,0.327,0.173
+cifar100,PICA (paper),0.31,0.337,0.171
+cifar100,CC (paper),0.431,0.429,0.266
